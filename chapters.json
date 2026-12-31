@@ -1,0 +1,50 @@
+[
+  {
+    "id": "01",
+    "title": "1. Introduction",
+    "path": "chapters/01.md",
+    "group": "Core"
+  },
+  {
+    "id": "02",
+    "title": "2. 8086 Machine Organization",
+    "path": "chapters/02.md",
+    "group": "Core"
+  },
+  {
+    "id": "03",
+    "title": "3. The 8086 Instruction Set",
+    "path": "chapters/03.md",
+    "group": "Core"
+  },
+  {
+    "id": "04",
+    "title": "4. 8086 System Design",
+    "path": "chapters/04.md",
+    "group": "Core"
+  },
+  {
+    "id": "05",
+    "title": "5. 8088 System Design",
+    "path": "chapters/05.md",
+    "group": "Core"
+  },
+  {
+    "id": "06",
+    "title": "6. ASM-86 Assembly Language",
+    "path": "chapters/06.md",
+    "group": "Core"
+  },
+  {
+    "id": "07",
+    "title": "7. PL/M-86",
+    "path": "chapters/07.md",
+    "group": "Core"
+  },
+  {
+    "id": "08",
+    "title": "8. Pascal",
+    "path": "chapters/08.md",
+    "group": "Core"
+  }
+]
